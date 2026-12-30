@@ -34,8 +34,10 @@ The application uses Google Gemini 2.5 Flash through LangChain to generate conte
 | Web Speech API | Voice input |
 | Python-dotenv | Environment variable management |
 
+
 ## 📁 Project Structure
 
+```text
 Param AI/
 │
 ├── app.py
@@ -52,6 +54,8 @@ Param AI/
 └── static/
     ├── style.css
     └── script.js
+```
+
 
 ### 5. Install Dependencies
 
