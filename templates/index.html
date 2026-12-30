@@ -1,0 +1,374 @@
+<!--
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Param AI | QnA Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-layout">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <span>Param AI</span>
+                <button class="sidebar-toggle" id="sidebar-toggle" title="Toggle sidebar">☰</button>
+            </div>
+
+            <button class="new-chat-button" id="new-chat-button">
+                <span>＋</span> New Chat
+            </button>
+
+            <div class="sidebar-section">
+                <p class="section-label">YOUR ASSISTANT</p>
+                <div class="sidebar-item active">
+                    <span>✧</span> Direct Chat
+                </div>
+                <div class="sidebar-item">
+                    <span>⌘</span> AI Assistant
+                </div>
+            </div>
+
+            <div class="sidebar-section history-section">
+                <p class="section-label">CONVERSATION</p>
+                <p class="history-note" id="history-note">
+                    Your current conversation appears here.
+                </p>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-item">
+                    <span>⚙</span> Settings
+                </div>
+                <div class="sidebar-item">
+                    <span>◐</span> Powered by Gemini
+                </div>
+                <div class="privacy-note">Your AI assistant, ready to help.</div>
+            </div>
+        </aside>
+
+        <main class="main-panel">
+            <header class="topbar">
+                <div class="topbar-brand">
+                    <span class="topbar-sparkle">✧</span>
+                    <span>Param AI</span>
+                </div>
+
+                <div class="model-badge">
+                    <span class="status-dot"></span>
+                    Gemini 2.5 Flash
+                    <span>⌄</span>
+                </div>
+            </header>
+
+            <section class="workspace" id="workspace">
+
+                <div class="welcome-screen" id="welcome-screen">
+                    <div class="hero-icon">✦</div>
+
+                    <h1>Welcome to Param AI</h1>
+
+                    <p class="welcome-description">
+                        Your personal AI assistant is here to help.
+                        Ask questions, explore ideas, write code,
+                        solve problems, and discover something new.
+                    </p>
+                </div>
+
+                <div class="chat-messages" id="chat-messages"></div>
+
+                <div class="composer-area">
+                    <form id="chat-form" class="chat-form">
+                        <div class="composer-top">
+                            <span class="composer-sparkle">✦</span>
+
+                            <textarea
+                                id="user-input"
+                                placeholder="Ask Param AI anything..."
+                                rows="2"
+                                required
+                            ></textarea>
+                        </div>
+
+                        <div class="composer-bottom">
+
+                            <button
+                                type="button"
+                                id="mic-button"
+                                aria-label="Start voice input"
+                                title="Speak your question"
+                            >
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="22"
+                                    height="22"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                                    <path d="M5 10a7 7 0 0 0 14 0"></path>
+                                    <path d="M12 17v5"></path>
+                                    <path d="M8 22h8"></path>
+                                </svg>
+                            </button>
+
+                            <button
+                                type="submit"
+                                id="send-button"
+                                aria-label="Send message"
+                                title="Send message"
+                            >
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="22"
+                                    height="22"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M12 19V5" />
+                                    <path d="M5 12l7-7 7 7" />
+                                </svg>
+                            </button>
+
+                        </div>
+                    </form>
+
+                    <p class="disclaimer">
+                        Param AI can make mistakes. Verify important information.
+                    </p>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+-->
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Param AI | QnA Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-layout">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <span>Param AI</span>
+                <!-- <button class="sidebar-toggle" id="sidebar-toggle" title="Toggle sidebar">☰</button> -->
+            </div>
+
+            <button class="new-chat-button" id="new-chat-button">
+                <span>＋</span> New Chat
+            </button>
+
+            
+
+            <div class="sidebar-section history-section">
+                <p class="section-label">CONVERSATION</p>
+                <p class="history-note" id="history-note">
+                    Your current conversation appears here.
+                </p>
+            </div>
+
+            <div class="sidebar-bottom">
+                
+                <div class="sidebar-item">
+                    <span>◐</span> Powered by Google Gemini
+                </div>
+                <div class="privacy-note">Your AI assistant, ready to help.</div>
+            </div>
+        </aside>
+
+        <main class="main-panel">
+<header class="topbar">
+    <div class="topbar-left">
+
+        <button
+            class="sidebar-toggle"
+            id="sidebar-toggle"
+            title="Toggle sidebar"
+            aria-label="Toggle sidebar"
+        >☰</button>
+
+        <div class="topbar-brand">
+            <span class="topbar-sparkle">✧</span>
+            <span>Param AI</span>
+        </div>
+
+    </div>
+
+    <div class="model-badge">
+        <span class="status-dot"></span>
+        Gemini 2.5 Flash
+        
+    </div>
+</header>
+
+            
+
+            <section class="workspace" id="workspace">
+
+                <div class="welcome-screen" id="welcome-screen">
+                    <div class="hero-icon">✦</div>
+
+                    <h1>Welcome to Param AI</h1>
+
+                    <p class="welcome-description">
+                        Your personal AI assistant is here to help.
+                        Ask questions, explore ideas, write code,
+                        solve problems, and discover something new.
+                    </p>
+                </div>
+
+                <div class="chat-messages" id="chat-messages"></div>
+
+                <div class="composer-area">
+                    <form id="chat-form" class="chat-form">
+
+                        <div
+                            id="pdf-attachment"
+                            class="pdf-attachment"
+                            hidden
+                        >
+                            <span>📄</span>
+                            <span id="pdf-filename"></span>
+
+                            <button
+                                type="button"
+                                id="remove-pdf"
+                                title="Remove PDF"
+                                aria-label="Remove PDF"
+                            >×</button>
+                        </div>
+
+                        <div class="composer-top">
+                            <span class="composer-sparkle">✦</span>
+
+                            <textarea
+                                id="user-input"
+                                placeholder="Ask Param AI anything..."
+                                rows="2"
+                                required
+                            ></textarea>
+                        </div>
+
+                        <div class="composer-bottom">
+
+                            <input
+                                type="file"
+                                id="pdf-upload"
+                                accept=".pdf,application/pdf"
+                                hidden
+                            >
+
+                            <button
+                                type="button"
+                                id="upload-button"
+                                aria-label="Upload PDF or files"
+                                title="Upload PDF or files"
+                            >
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="22"
+                                    height="22"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M12 5v14"></path>
+                                    <path d="M5 12h14"></path>
+                                </svg>
+                            </button>
+
+                            <button
+                                type="button"
+                                id="mic-button"
+                                aria-label="Start voice input"
+                                title="Speak your question"
+                            >
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="22"
+                                    height="22"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                                    <path d="M5 10a7 7 0 0 0 14 0"></path>
+                                    <path d="M12 17v5"></path>
+                                    <path d="M8 22h8"></path>
+                                </svg>
+                            </button>
+
+                            <button
+                                type="submit"
+                                id="send-button"
+                                aria-label="Send message"
+                                title="Send message"
+                            >
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="22"
+                                    height="22"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M12 19V5" />
+                                    <path d="M5 12l7-7 7 7" />
+                                </svg>
+                            </button>
+
+                        </div>
+                    </form>
+
+                    <p class="disclaimer">
+                        Param AI can make mistakes. Verify important information.
+                    </p>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
