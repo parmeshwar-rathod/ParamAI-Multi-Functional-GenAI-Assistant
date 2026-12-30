@@ -31,63 +31,27 @@ The application uses Google Gemini 2.5 Flash through LangChain to generate conte
 | CSS3 | User interface styling |
 | JavaScript | Frontend interactions |
 | PyPDF | PDF text extraction |
-| SpeechRecognition API | Voice input |
+| Web Speech API | Voice input |
 | Python-dotenv | Environment variable management |
 
 ## 📁 Project Structure
 
-```text
 Param AI/
 │
 ├── app.py
-├── .env
 ├── README.md
 ├── requirements.txt
 │
-├── flask_session/
-│
 ├── notebooks/
-│   └── Jupyter Notebook files
+│   ├── 1_basic_langchain_with_openai.ipynb
+│   └── 2_prompt_chains.ipynb
 │
 ├── templates/
 │   └── index.html
 │
-├── static/
-│   ├── style.css
-│   └── script.js
-│
-├── uploads/
-│
-└── env/
-```
-
-## ⚙️ Installation and Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/Param-AI.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd Param-AI
-```
-
-### 3. Create a Virtual Environment
-
-```bash
-python -m venv env
-```
-
-### 4. Activate the Virtual Environment
-
-For Windows PowerShell:
-
-```powershell
-.\env\Scripts\Activate.ps1
-```
+└── static/
+    ├── style.css
+    └── script.js
 
 ### 5. Install Dependencies
 
