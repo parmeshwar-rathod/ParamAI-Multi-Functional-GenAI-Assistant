@@ -34,7 +34,6 @@ The application uses Google Gemini 2.5 Flash through LangChain to generate conte
 | Web Speech API | Voice input |
 | Python-dotenv | Environment variable management |
 
-
 ## 📁 Project Structure
 
 ```text
@@ -56,23 +55,56 @@ Param AI/
     └── script.js
 ```
 
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/parmeshwar-rathod/param-ai-qna-chatbot.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd param-ai-qna-chatbot
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv env
+```
+
+### 4. Activate the Virtual Environment
+
+**Windows PowerShell:**
+
+```powershell
+.\env\Scripts\Activate.ps1
+```
+
+**Windows Command Prompt:**
+
+```cmd
+env\Scripts\activate
+```
 
 ### 5. Install Dependencies
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ### 6. Configure Environment Variables
 
-Create a `.env` file in the project root directory and add your Google Gemini API key:
+Create a `.env` file in the project root directory and add your API key and Flask secret key:
 
 ```env
 GOOGLE_API_KEY=your_google_gemini_api_key
 FLASK_SECRET_KEY=your_secret_key
 ```
 
-Keep your actual API keys private. Never upload your `.env` file to GitHub.
+**Important:** Replace the placeholder values with your actual credentials. Keep your API keys private and never upload your `.env` file to GitHub.
 
 ### 7. Run the Application
 
@@ -100,6 +132,7 @@ http://127.0.0.1:5000
 - API keys are managed through environment variables.
 - Sensitive configuration files should not be committed to GitHub.
 - Uploaded documents and session data should be handled securely.
+- Never expose your Google Gemini API key in public repositories.
 
 ## 🔮 Future Improvements
 
@@ -112,7 +145,7 @@ http://127.0.0.1:5000
 
 **Parmeshwar Rathod**
 
-GitHub: https://github.com/parmeshwar-rathod
+GitHub: [parmeshwar-rathod](https://github.com/parmeshwar-rathod)
 
 ---
 
