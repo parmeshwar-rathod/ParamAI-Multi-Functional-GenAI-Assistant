@@ -1,4 +1,4 @@
-# ✦ Param AI – AI-Powered Q&A Chatbot
+# ✦ Param AI – Multi-Functional Generative AI Assistant
 
 Param AI is an AI-powered conversational chatbot built using Python, Flask, LangChain, and Google Gemini 2.5 Flash. It provides an interactive platform where users can ask questions, receive AI-generated answers, upload PDF documents for question answering, and maintain conversation history.
 
@@ -60,13 +60,13 @@ Param AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/parmeshwar-rathod/param-ai-qna-chatbot.git
+git clone https://github.com/parmeshwar-rathod/ParamAI-Multi-Functional-GenAI-Assistant.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd param-ai-qna-chatbot
+cd ParamAI-Multi-Functional-GenAI-Assistant
 ```
 
 ### 3. Create a Virtual Environment
